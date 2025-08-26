@@ -1,0 +1,17 @@
+# Core libraries
+pandas
+numpy
+
+# Visualizations
+matplotlib
+seaborn
+plotly
+
+# Scikit-learn for machine learning models and evaluation
+scikit-learn
+
+# Yellowbrick for confusion matrix visualization
+yellowbrick
+
+# Optional but recommended: Jupyter for notebooks
+jupyter
