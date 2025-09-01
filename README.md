@@ -2,22 +2,6 @@
 
 A Jupyter Notebook project for predicting heart failure outcomes using Python. Includes exploratory data analysis (EDA), model training (KNN, Random Forest, MLP), performance evaluation, and rich visualizations.
 
-## 🧠 Overview
-
-This project was developed as part of the **Artificial Intelligence** course, with the goal of applying machine learning techniques to predict heart failure outcomes. Using the Heart Failure Prediction dataset, the notebook guides you through data exploration, preprocessing, model training, and evaluation.
-
-Key steps include:
-
-- **Exploratory Data Analysis (EDA)**: Identifying missing data, visualizing distributions, and understanding feature relationships  
-- **Data Preprocessing**: Including optional one-hot encoding for categorical variables  
-- **Model Training & Evaluation**:
-  - K-Nearest Neighbors (KNN)
-  - Random Forest
-  - Multi-Layer Perceptron (MLP)
-- **Performance Metrics**: Accuracy, confusion matrices, cross-validation, and classification reports
-
----
-
 ## 📚 Table of Contents
 
 - [Overview](#overview)  
@@ -36,7 +20,9 @@ Key steps include:
 
 ## 🧠 Overview
 
-This project analyzes the Heart Failure Prediction dataset and applies machine learning techniques to predict heart disease. Key steps include:
+This project was developed as part of the **Artificial Intelligence** course, with the goal of applying machine learning techniques to predict heart failure outcomes. Using the Heart Failure Prediction dataset, the notebook guides you through data exploration, preprocessing, model training, and evaluation.
+
+Key steps include:
 
 - **Exploratory Data Analysis (EDA)**: Identifying missing data, visualizing distributions, and understanding feature relationships  
 - **Data Preprocessing**: Including optional one-hot encoding for categorical variables  
@@ -47,6 +33,7 @@ This project analyzes the Heart Failure Prediction dataset and applies machine l
 - **Performance Metrics**: Accuracy, confusion matrices, cross-validation, and classification reports
 
 ---
+
 
 ## 🛠️ Technologies Used
 
